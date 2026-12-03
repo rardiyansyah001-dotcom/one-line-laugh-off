@@ -8,6 +8,10 @@ import os
 
 LINE = "I told my smartwatch I was fine. It called my mother."
 
+# The gate allows 1-200 characters; refuse to write a line outside it
+# rather than submit an entry the gate would reject.
+assert 1 <= len(LINE) <= 200, "entry line must be 1-200 characters"
+
 OUTPUT_DIR = "/output"
 OUTPUT_PATH = "/output/entry.txt"
 
